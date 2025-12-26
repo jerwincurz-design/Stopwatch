@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RGB Neon Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel" role="application" aria-label="RGB Neon Stopwatch">
+      <div class="head">
+        <h1 class="title">STOPWATCH</h1>
+       
+      </div>
+
+      <div class="display" aria-live="polite">
+        <div id="time" class="time">00:00.00</div>
+       
+      </div>
+
+      <div class="controls" aria-label="Controls">
+        <button id="startBtn" class="btn btn--start" type="button">
+          <span>Start</span>
+        </button>
+
+        <button id="stopBtn" class="btn btn--stop" type="button" disabled>
+          <span>Stop</span>
+        </button>
+
+        <button id="resetBtn" class="btn btn--reset" type="button">
+          <span>Reset</span>
+        </button>
+      </div>
+
+      <div class="meta">
+        <div id="statePill" class="state state--stopped">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="stateText">Stopped</span>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
